@@ -32,7 +32,6 @@ The catalog grows as new titles are ready for release. See [[Games]] for details
 
 ## Coming soon
 
-- Space Invaders (C# with Raylib-cs)
 - Tetris (C# with Raylib-cs)
 - Snake
 - 2048
