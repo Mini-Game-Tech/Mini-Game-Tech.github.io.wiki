@@ -10,6 +10,7 @@ This wiki is the central reference for the project: where to get the games, how 
 
 | Page | What you will find |
 |------|--------------------|
+| [[History]] | The Story of the Web Site |
 | [[Games]] | The full catalog, with supported platforms and technologies |
 | [[Download and Installation]] | Step-by-step instructions to download and run a game |
 | [[Roadmap]] | Upcoming releases and long-term plans |
