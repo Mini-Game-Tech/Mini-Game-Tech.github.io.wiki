@@ -13,6 +13,7 @@ This wiki is the central reference for the project: where to get the games, how 
 | [[Games]] | The full catalog, with supported platforms and technologies |
 | [[Download and Installation]] | Step-by-step instructions to download and run a game |
 | [[Roadmap]] | Upcoming releases and long-term plans |
+| [[History]] | Website History |
 | [[Distribution Policy]] | Platform availability and licensing of each game |
 | [[Reporting Issues]] | How to report bugs and suggest improvements |
 
