@@ -298,3 +298,5 @@ What began as a love letter to gaming history has become a growing digital archi
 - Core genres: arcade classics, platformers, shooters, puzzle games
 - Main technologies: Python, C#, Pygame, PyInstaller, .NET, HTML/CSS, GitHub Pages
 - Project identity: retro, modern, accessible, independent, nostalgic, and fun
+
+[[← Back to Home]](https://github.com/minigame-tech/minigame-tech.github.io/wiki)
