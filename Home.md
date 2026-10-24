@@ -26,6 +26,7 @@ This wiki is the central reference for the project: where to get the games, how 
 | Frogger | Python   |   ✅   |    ✅    |
 | Pacman  | Python   |   ✅   |    ❌    |
 | Space Invaders | C# | ✅ | ✅ |
+| Tetris | C# | ✅ | ✅ |
 
 The catalog grows as new titles are ready for release. See [[Games]] for details.
 
@@ -33,7 +34,6 @@ The catalog grows as new titles are ready for release. See [[Games]] for details
 
 ## Coming soon
 
-- Tetris (C# with Raylib-cs)
 - Snake
 - 2048
 - Donkey Kong
