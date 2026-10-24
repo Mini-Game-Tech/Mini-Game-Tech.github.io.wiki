@@ -14,6 +14,7 @@ This page explains how to get a game and run it on your computer. There are two 
 | Frogger | ✅ | ✅ |
 | Pac-Man | ✅ | ❌ |
 | Space Invaders | ✅ | ✅ |
+| Tetris | ✅ | ✅ |
 
 The up-to-date list is always on the [[Games]] page.
 
@@ -88,6 +89,21 @@ Running from source requires the tools of the language each game is written in. 
     git clone https://github.com/minigame-tech/SpaceInvaders.git
     cd SpaceInvaders
     dotnet run --project src/Space_Invaders.Game
+
+---
+
+### Tetris (C# / .NET)
+
+**Requirements**
+
+- The **.NET SDK** version specified in the repository's `global.json` ([download](https://dotnet.microsoft.com/download))
+- Git
+
+**Steps**
+
+    git clone https://github.com/minigame-tech/Tetris.git
+    cd Tetris
+    dotnet run --project src/Tetris.Game
 
 ---
 
