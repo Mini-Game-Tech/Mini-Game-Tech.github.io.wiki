@@ -13,6 +13,7 @@ Open an issue in the repository of the game or component concerned:
 | Frogger | [Frogger](https://github.com/SalvoCodes-developer/Frogger/issues) |
 | Pac-Man | [PacMan](https://github.com/minigame-tech/PacMan/issues) |
 | Space Invaders | [SpaceInvaders](https://github.com/minigame-tech/SpaceInvaders/issues) |
+| Tetris | [Tetris](https://github.com/minigame-tech/Tetris) |
 | Website, downloads, wiki | [minigame-tech.github.io](https://github.com/minigame-tech/minigame-tech.github.io/issues) |
 
 If you are not sure which repository is the right one, use the website repository and mention the game in the title.
