@@ -24,6 +24,7 @@ Availability depends on each game and is shown on the [[Games]] page:
 | Frogger | ✅ | ✅ |
 | Pac-Man | ✅ | ❌ |
 | Space Invaders | ✅ | ✅ |
+| Tetris | ✅ | ✅ |
 
 Not every game is released for every operating system at the same time. A missing platform does not mean it will never be supported: new builds are added as they are tested and ready. Planned releases are tracked on the [[Roadmap]].
 
@@ -54,6 +55,7 @@ The games are non-commercial, fan-made educational remakes. The titles, characte
 | Frogger | Konami |
 | Pac-Man | Namco (Bandai Namco) |
 | Space Invaders | Taito Corporation |
+! Tetris | Konami |
 
 This project is not affiliated with or endorsed by any of them.
 
@@ -62,7 +64,7 @@ This project is not affiliated with or endorsed by any of them.
 | Component | Used by | Author |
 |-----------|---------|--------|
 | [g2d](https://github.com/tomamic) graphics library | Frogger, Pac-Man | Prof. Michele Tomaiuolo |
-| [Raylib-cs](https://github.com/raylib-cs/raylib-cs) / [raylib](https://www.raylib.com/) | Space Invaders | Raylib-cs contributors / Ramon Santamaria (@raysan5) |
+| [Raylib-cs](https://github.com/raylib-cs/raylib-cs) / [raylib](https://www.raylib.com/) | Space Invaders, Tetris | Raylib-cs contributors / Ramon Santamaria (@raysan5) |
 | [Pygame](https://www.pygame.org/) | Frogger, Pac-Man | Pygame community |
 
 Each component remains under its own license.
