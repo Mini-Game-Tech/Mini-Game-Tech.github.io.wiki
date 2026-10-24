@@ -13,8 +13,8 @@ This page describes where the project is heading: upcoming game releases, planne
 | Frogger | ✅ Released |
 | Pac-Man | ✅ Released |
 | Space Invaders | ✅ Released |
-| Tetris | 🔧 In development |
-| Snake | 🗓️ Planned |
+| Tetris | ✅ Released |
+| Snake | 🔧 In development |
 | 2048 | 🗓️ Planned |
 | Donkey Kong | 🗓️ Planned |
 
@@ -55,6 +55,11 @@ All planned gameplay and polish features have been completed:
 - ✅ Mystery UFO, score counter, high score and increasing difficulty
 - ✅ Sound effects, music, main menu and Game Over screen
 - ✅ Explosion animations and smooth screen transitions
+
+## Tetris
+All planned gameplay and polish features have been completed:
+- ✅ Main Menu and main game
+- ✅ Sound effects, music, main menu and Game Over screen
 
 ---
 
