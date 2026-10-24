@@ -13,6 +13,7 @@ For installation steps, see [[Download and Installation]].
 | [Frogger](#frogger) | Available | Python | ✅ | ✅ | [Repository](https://github.com/minigame-tech/Frogger) |
 | [Pac-Man](#pac-man) | Available | Python | ✅ | ❌ | [Repository](https://github.com/minigame-tech/PacMan) |
 | [Space Invaders](#space-invaders) | Available | C# (.NET) | ✅ | ✅ | [Repository](https://github.com/minigame-tech/Space-Invaders) |
+| [Tetris](#tetris) | Available | C# (.NET) | ✅ | ✅ | [Repository](https://github.com/minigame-tech/Tetris) |
 
 ---
 
@@ -100,6 +101,26 @@ A remake of the classic fixed-shooter, written in C# on .NET with [Raylib-cs](ht
 |:---:|--------|
 | `←` `→` or `A` `D` | Move the ship |
 | `Space` | Shoot |
+
+---
+
+## Tetris
+
+A remake of the classic Russian puzle game, written in C# on .NET with [Raylib-cs](https://github.com/raylib-cs/raylib-cs) for rendering, input and audio. Game logic is kept separate from the presentation layer, so it can be unit-tested.
+
+**Features**
+- Score counter, high score and increasing difficulty
+- Sound effects, music, main menu, Game Over screen
+- Frame-rate independent movement based on delta time
+
+**Controls**
+| Key | Action |
+|:---:|--------|
+| Directional Key | Rotate the piece and fall down |
+| Space | The piece fall down immediatly|
+| P | Pause |
+| ESC | Exit |
+---
 
 **Technical details**
 
