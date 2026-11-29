@@ -98,6 +98,7 @@ The initial catalog highlights several games that quickly became the pillars of 
 - Frogger
 - Pacman
 - Space Invaders
+- Tetris
 
 These titles were selected because they are iconic, easy to recognize, and strongly tied to the spirit of retro gaming. They also provide a natural path for new players to understand the project quickly: the games are familiar, engaging, and immediately legible.
 
@@ -183,10 +184,10 @@ Minigame Tech has never been designed as a static one-off project. It clearly ca
 
 The project already announces future classic titles, including:
 
-- Tetris
 - Snake
 - 2048
 - Donkey Kong
+- Out Run
 
 This roadmap matters because it shows a long-term strategic direction. The project is not only focused on current popularity; it is building a legacy around the broader arcade canon.
 
