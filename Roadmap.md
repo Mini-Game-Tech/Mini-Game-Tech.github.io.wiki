@@ -15,8 +15,8 @@ This page describes where the project is heading: upcoming game releases, planne
 | Space Invaders | ✅ Released |
 | Tetris | ✅ Released |
 | Snake | 🔧 In development |
-| 2048 | 🗓️ Planned |
-| Donkey Kong | 🗓️ Planned |
+| 2048 | 🔧 In development |
+| Donkey Kong | 🔧 In development |
 
 Released games are listed on the [[Games]] page.
 
@@ -65,7 +65,7 @@ All planned gameplay and polish features have been completed:
 
 ## Website and documentation
 
-- 🗓️ **Redesigned website**: a more professional look, with a new home page and a separate page dedicated to the game list.
+- ✅ **Redesigned website**: a more professional look, with a new home page and a separate page dedicated to the game list.
 - 🔧 **Wiki**: documentation for every game, installation guides and contribution instructions.
 
 ---
