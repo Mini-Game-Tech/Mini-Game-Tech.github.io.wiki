@@ -140,12 +140,13 @@ Each repository includes build and run instructions in its README. In short:
 - **Frogger**: `pip install pygame`, then `python main.py`
 - **Pac-Man**: `pip install pygame`, then `python main.py`
 - **Space Invaders**: `dotnet run --project src/Space_Invaders.Game`
+- **Tetris**: `dotnet run --project src/Space_Invaders.Game`
 
 ---
 
 ## Legal notice
 
-Frogger, Pac-Man and Space Invaders are trademarks and copyrighted works of their respective owners. These are non-commercial, fan-made educational projects and are not affiliated with or endorsed by them. Original artwork and sprites remain the property of their owners and are not covered by the licenses of this project's source code.
+Frogger, Pac-Man, Space Invaders and Tetris are trademarks and copyrighted works of their respective owners. These are non-commercial, fan-made educational projects and are not affiliated with or endorsed by them. Original artwork and sprites remain the property of their owners and are not covered by the licenses of this project's source code.
 
 ---
 
