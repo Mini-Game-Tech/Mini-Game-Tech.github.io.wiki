@@ -37,6 +37,7 @@ The catalog grows as new titles are ready for release. See [[Games]] for details
 - Snake
 - 2048
 - Donkey Kong
+- Out Run
 
 After these releases, development will move on to original games. See the [[Roadmap]] for more.
 
