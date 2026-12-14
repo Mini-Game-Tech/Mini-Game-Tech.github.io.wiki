@@ -27,19 +27,9 @@ This wiki is the central reference for the project: where to get the games, how 
 | Pacman  | Python   |   ✅   |    ❌    |
 | Space Invaders | C# | ✅ | ✅ |
 | Tetris | C# | ✅ | ✅ |
+| Snake | C# | ✅ | ✅ |
 
 The catalog grows as new titles are ready for release. See [[Games]] for details.
-
----
-
-## Coming soon
-
-- Snake
-- 2048
-- Donkey Kong
-- Out Run
-
-After these releases, development will move on to original games. See the [[Roadmap]] for more.
 
 ---
 
